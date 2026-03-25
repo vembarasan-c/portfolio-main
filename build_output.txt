@@ -1,0 +1,25 @@
+vite v5.4.21 building for production...
+transforming...
+✓ 2149 modules transformed.
+x Build failed in 8.93s
+error during build:
+src/components/Navbar.jsx (3:18): "Github" is not exported by "node_modules/lucide-react/dist/esm/lucide-react.js", imported by "src/components/Navbar.jsx".
+file: /home/vembarasan/Vembarasan/portfolio-new/src/components/Navbar.jsx:3:18
+
+1: import React, { useState, useEffect } from 'react'
+2: import { motion, AnimatePresence } from 'framer-motion'
+3: import { Menu, X, Github, Twitter, Instagram, MessageSquare } from 'lucide-react'
+                     ^
+4: 
+5: const navLinks = [
+
+    at getRollupError (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/parseAst.js:406:41)
+    at error (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/parseAst.js:402:42)
+    at Module.error (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/node-entry.js:17065:16)
+    at Module.traceVariable (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/node-entry.js:17477:29)
+    at ModuleScope.findVariable (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/node-entry.js:15090:39)
+    at Identifier.bind (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/node-entry.js:5450:40)
+    at Property.bind (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/node-entry.js:2832:23)
+    at ObjectExpression.bind (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/node-entry.js:2828:28)
+    at ArrayExpression.bind (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/node-entry.js:2828:28)
+    at VariableDeclarator.bind (file:///home/vembarasan/Vembarasan/portfolio-new/node_modules/rollup/dist/es/shared/node-entry.js:2832:23)
