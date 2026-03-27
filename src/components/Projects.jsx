@@ -3,68 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ExternalLink, Code, ChevronLeft, ChevronRight, Play } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
-const projects = [
-  {
-    id: 1,
-    title: 'E-Commerce Platform Redesign',
-    category: 'Modernizing the shopping experience with seamless UX.',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1200',
-    mockup: 'laptop-phone',
-    tech: ['React', 'Node.js', 'Framer'],
-    color: 'neon-blue',
-    links: { github: '#', live: '#' }
-  },
-  {
-    id: 2,
-    title: 'Cyber Security Dashboard',
-    category: 'Real-time threat detection and network analysis.',
-    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200',
-    mockup: 'laptop',
-    tech: ['Java', 'Spring Boot', 'SQL'],
-    color: 'neon-pink',
-    links: { github: '#', live: '#' }
-  },
-  {
-    id: 3,
-    title: 'AI Portfolio Assistant',
-    category: 'Intelligent chatbot for client interaction and lead generation.',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1200',
-    mockup: 'phone',
-    tech: ['Python', 'OpenAI', 'React'],
-    color: 'neon-yellow',
-    links: { github: '#', live: '#' }
-  },
-  {
-    id: 4,
-    title: 'Fintech Mobile App',
-    category: 'Secure and intuitive banking experience.',
-    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=1200',
-    mockup: 'phone',
-    tech: ['React Native', 'Firebase'],
-    color: 'neon-purple',
-    links: { github: '#', live: '#' }
-  },
-  {
-    id: 5,
-    title: 'Supply Chain Tracker',
-    category: 'Blockchain-based logistics management system.',
-    image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=1200',
-    mockup: 'laptop',
-    tech: ['Solidity', 'Web3', 'Node'],
-    color: 'neon-green',
-    links: { github: '#', live: '#' }
-  },
-  {
-    id: 6,
-    title: 'Creative Studio Platform',
-    category: 'Collaboration tool for designers and art directors.',
-    image: 'https://images.unsplash.com/photo-1542744094-24638eff58bb?auto=format&fit=crop&q=80&w=1200',
-    mockup: 'laptop-phone',
-    tech: ['Next.js', 'Tailwind', 'Supabase'],
-    color: 'neon-blue',
-    links: { github: '#', live: '#' }
-  }
-]
+import { projects } from '../data/projects'
 
 const Projects = () => {
   const [currentIndex, setCurrentIndex] = useState(0)

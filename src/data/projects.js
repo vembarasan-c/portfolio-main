@@ -1,0 +1,93 @@
+export const projects = [
+  {
+    id: 1,
+    title: 'Billing Software Application',
+    category: 'Full-stack production-ready billing solution for printing shops.',
+    description: 'Designed and deployed a custom Billing Software solution actively used in production by real-world businesses. The system streamlines complex manual processes, transaction tracking, and customer management with high reliability and a seamless user interface.',
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=1200',
+    mockup: 'laptop-phone',
+    tech: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Vercel'],
+    color: 'neon-blue',
+    links: { github: '#', live: '#' },
+    challenge: 'Redesigning a legacy manual billing process to eliminate calculation errors and improve data consistency across multiple shop locations.',
+    solution: 'Engineered a robust Spring Boot backend with a PostgreSQL database, featuring automated invoice generation, real-time transaction tracking, and a secure cloud-native deployment architecture.',
+    impact: 'Successfully reduced billing processing time by 70% and eliminated 100% of manual calculation errors for the client shops.',
+    features: [
+      'Automated Invoice Generation: Instant creation of professional, GST-compliant invoices with custom branding.',
+      'Real-time Inventory Tracking: Accurate monitoring of stock levels for printing materials and paper types.',
+      'Secure Transaction Management: Comprehensive logging of all sales, payments, and expenses with data persistence.',
+      'Multi-Shop Synchronization: Centralized database management allowing owners to monitor multiple shop locations remotely.',
+      'Role-Based Access Control: Secure login system for staff and administrators to protect sensitive financial data.'
+    ]
+  },
+  {
+    id: 2,
+    title: 'E-Commerce Platform Redesign',
+    category: 'Modernizing the shopping experience with seamless UX.',
+    description: 'A comprehensive overhaul of a legacy e-commerce platform. Focused on mobile-first design, lightning-fast checkout flows, and a vibrant neon aesthetic.',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1200',
+    mockup: 'laptop-phone',
+    tech: ['React', 'Node.js', 'Framer', 'Tailwind'],
+    color: 'neon-pink',
+    links: { github: '#', live: '#' },
+    challenge: 'Modernizing a dated user experience while maintaining brand integrity and high security standards.',
+    solution: 'Implementing a reactive architecture with real-time updates and a modular design system.',
+    impact: 'Resulted in a 40% increase in user engagement and 25% faster load times across all platforms.'
+  },
+  {
+    id: 3,
+    title: 'Cyber Security Dashboard',
+    category: 'Real-time threat detection and network analysis.',
+    description: 'A sophisticated security monitoring tool for IT professionals, providing real-time insights into network traffic and potential vulnerabilities.',
+    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200',
+    mockup: 'laptop',
+    tech: ['Java', 'Spring Boot', 'SQL', 'Docker'],
+    color: 'neon-yellow',
+    links: { github: '#', live: '#' },
+    challenge: 'Visualizing high-velocity security data feeds without compromising system performance.',
+    solution: 'Developed a dual-stream data processing pipeline that separates critical alerts from routine logging.',
+    impact: 'Improved threat detection response time by 50% and reduced alert fatigue for security teams.'
+  },
+  {
+    id: 4,
+    title: 'AI Portfolio Assistant',
+    category: 'Intelligent chatbot for client interaction.',
+    description: 'An AI-powered assistant designed to guide visitors through the portfolio, answer technical questions, and capture leads automatically.',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1200',
+    mockup: 'phone',
+    tech: ['Python', 'OpenAI', 'React', 'FastAPI'],
+    color: 'neon-purple',
+    links: { github: '#', live: '#' },
+    challenge: 'Integrating advanced language models while ensuring low latency and contextual accuracy.',
+    solution: 'Implemented a custom vector-based search layer to provide the AI with specific knowledge about the developer\'s background.',
+    impact: 'Automated 80% of routine technical inquiries and increased recruiter engagement by 35%.'
+  },
+  {
+    id: 5,
+    title: 'Fintech Mobile App',
+    category: 'Secure and intuitive banking experience.',
+    description: 'A mobile-first banking application focused on accessibility, transparency, and personal finance management for modern users.',
+    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=1200',
+    mockup: 'phone',
+    tech: ['React Native', 'Firebase', 'Chart.js'],
+    color: 'neon-green',
+    links: { github: '#', live: '#' },
+    challenge: 'Creating a highly secure yet user-friendly interface for sensitive financial transactions.',
+    solution: 'Integrated multi-factor biometric authentication and real-time fraud detection alerts.',
+    impact: 'Achieved a 4.8/5 star rating on the App Store with zero security breaches since launch.'
+  },
+  {
+    id: 6,
+    title: 'Supply Chain Tracker',
+    category: 'Logistics management with blockchain transparency.',
+    description: 'A decentralized tracking system that ensures transparency and traceability across complex global supply chains using blockchain technology.',
+    image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=1200',
+    mockup: 'laptop',
+    tech: ['Solidity', 'Web3', 'Node', 'React'],
+    color: 'neon-blue',
+    links: { github: '#', live: '#' },
+    challenge: 'Synchronizing real-time logistics data with the immutable nature of blockchain records.',
+    solution: 'Developed a hybrid layer that handles off-chain processing for speed and on-chain validation for trust.',
+    impact: 'Enhanced supply chain visibility by 90% and reduced shipping disputes by 60%.'
+  }
+]

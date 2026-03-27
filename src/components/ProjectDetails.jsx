@@ -1,22 +1,9 @@
 import React from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { ChevronLeft, ExternalLink, Code as GithubIcon, Globe } from 'lucide-react'
+import { ChevronLeft, ExternalLink, Globe, Cpu, Award, Code } from 'lucide-react'
 
-// Using the same projects data (normally would be in a shared store/file)
-const projects = [
-  {
-    id: 1,
-    title: 'E-Commerce Platform Redesign',
-    category: 'Modernizing the shopping experience with seamless UX.',
-    description: 'A comprehensive overhaul of a legacy e-commerce platform. Focused on mobile-first design, lightning-fast checkout flows, and a vibrant neon aesthetic that appeals to Gen-Z shoppers.',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1200',
-    tech: ['React', 'Node.js', 'Framer', 'Tailwind', 'Stripe'],
-    color: 'neon-blue',
-    links: { github: '#', live: '#' }
-  },
-  // ... other projects would go here ...
-]
+import { projects } from '../data/projects'
 
 const ProjectDetails = () => {
   const { id } = useParams()
@@ -24,9 +11,9 @@ const ProjectDetails = () => {
 
   return (
     <div className="min-h-screen pt-32 pb-20 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-6xl mx-auto text-white">
         <Link 
-          to="/" 
+          to="/#projects" 
           className="inline-flex items-center gap-2 text-white/40 hover:text-white transition-colors mb-12 group"
         >
           <ChevronLeft size={20} className="group-hover:-translate-x-1 transition-transform" /> BACK TO PORTFOLIO
@@ -58,7 +45,7 @@ const ProjectDetails = () => {
                 LAUNCH PROJECT <ExternalLink size={16} />
               </a>
               <a href={project.links.github} className="px-10 py-5 glass rounded-full font-black tracking-widest text-xs uppercase flex items-center gap-3 border border-white/10 hover:border-white/30 transition-all">
-                GITHUB REPO <GithubIcon size={16} />
+                GITHUB REPO <Code size={16} />
               </a>
             </div>
           </motion.div>
@@ -75,31 +62,57 @@ const ProjectDetails = () => {
           </motion.div>
         </div>
 
-        <div className="mt-32 space-y-12">
-          <h2 className="text-4xl font-black">Project Overview</h2>
-          <div className="grid md:grid-cols-3 gap-12">
-            <div className="space-y-4">
-              <div className="w-12 h-12 glass rounded-2xl flex items-center justify-center border border-white/5">
-                <Globe size={20} className="text-neon-blue" />
+        <div className="mt-32 space-y-20">
+          <div>
+            <h2 className="text-4xl font-black italic tracking-tight mb-12">Project Overview</h2>
+            <div className="grid md:grid-cols-3 gap-12">
+              <div className="space-y-4">
+                <div className="w-12 h-12 glass rounded-2xl flex items-center justify-center border border-white/5 shadow-xl">
+                  <Globe size={20} className="text-neon-blue" />
+                </div>
+                <h4 className="text-xl font-bold uppercase tracking-widest text-white/60">Challenge</h4>
+                <p className="text-white/40 leading-relaxed font-bold tracking-wide italic">{project.challenge}</p>
               </div>
-              <h4 className="text-xl font-bold uppercase tracking-widest text-white/60">Challenge</h4>
-              <p className="text-white/40 leading-relaxed">Modernizing a dated user experience while maintaining brand integrity and high security standards.</p>
-            </div>
-            <div className="space-y-4">
-              <div className="w-12 h-12 glass rounded-2xl flex items-center justify-center border border-white/5">
-                <Code size={20} className="text-neon-pink" />
+              <div className="space-y-4">
+                <div className="w-12 h-12 glass rounded-2xl flex items-center justify-center border border-white/5 shadow-xl">
+                  <Cpu size={20} className="text-neon-pink" />
+                </div>
+                <h4 className="text-xl font-bold uppercase tracking-widest text-white/60">Solution</h4>
+                <p className="text-white/40 leading-relaxed font-bold tracking-wide italic">{project.solution}</p>
               </div>
-              <h4 className="text-xl font-bold uppercase tracking-widest text-white/60">Solution</h4>
-              <p className="text-white/40 leading-relaxed">Implementing a reactive architecture with real-time updates and a modular design system.</p>
-            </div>
-            <div className="space-y-4">
-              <div className="w-12 h-12 glass rounded-2xl flex items-center justify-center border border-white/5">
-                <GithubIcon size={20} className="text-neon-yellow" />
+              <div className="space-y-4">
+                <div className="w-12 h-12 glass rounded-2xl flex items-center justify-center border border-white/5 shadow-xl">
+                  <Award size={20} className="text-neon-yellow" />
+                </div>
+                <h4 className="text-xl font-bold uppercase tracking-widest text-white/60">Impact</h4>
+                <p className="text-white/40 leading-relaxed font-bold tracking-wide italic">{project.impact}</p>
               </div>
-              <h4 className="text-xl font-bold uppercase tracking-widest text-white/60">Impact</h4>
-              <p className="text-white/40 leading-relaxed">Resulted in a 40% increase in user engagement and 25% faster load times across all platforms.</p>
             </div>
           </div>
+
+          {project.features && (
+            <div className="space-y-12">
+              <h2 className="text-4xl font-black italic tracking-tight">Key Features & Implementation</h2>
+              <div className="grid md:grid-cols-2 gap-8">
+                {project.features.map((feature, fIdx) => (
+                  <motion.div
+                    key={fIdx}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ delay: fIdx * 0.1 }}
+                    className="p-8 glass rounded-[2rem] border border-white/5 hover:border-white/10 transition-all group/feat"
+                  >
+                    <div className="flex gap-4">
+                      <div className="w-2 h-2 rounded-full bg-white/20 mt-2 shrink-0 group-hover/feat:bg-neon-blue transition-colors shadow-[0_0_10px_rgba(255,255,255,0.3)]"></div>
+                      <p className="text-white/60 group-hover/feat:text-white leading-relaxed font-bold tracking-wide transition-colors">
+                        {feature}
+                      </p>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </div>

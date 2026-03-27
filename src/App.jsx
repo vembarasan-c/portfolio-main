@@ -1,5 +1,5 @@
-import React from 'react'
-import { Routes, Route } from 'react-router-dom'
+import React, { useEffect } from 'react'
+import { useLocation, Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Skills from './components/Skills'
@@ -10,6 +10,27 @@ import ProfilePage from './components/ProfilePage'
 import DetailsPage from './components/DetailsPage'
 import ProjectDetails from './components/ProjectDetails'
 import AllProjects from './components/AllProjects'
+
+const ScrollToHash = () => {
+  const { pathname, hash } = useLocation();
+
+  React.useEffect(() => {
+    if (hash) {
+      const id = hash.replace('#', '');
+      const element = document.getElementById(id);
+      if (element) {
+        // Adding a slight delay to ensure the DOM is fully loaded/rendered
+        setTimeout(() => {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }, 100);
+      }
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname, hash]);
+
+  return null;
+};
 
 const Home = () => (
   <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-32 py-20">
@@ -46,6 +67,7 @@ function App() {
       <div className="fixed bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-neon-pink/20 blur-[120px] rounded-full pointer-events-none"></div>
 
       <div className="relative z-10">
+        <ScrollToHash />
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />

@@ -3,14 +3,7 @@ import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { ChevronLeft } from 'lucide-react'
 
-const projects = [
-  { id: 1, title: 'E-Commerce Platform Redesign', category: 'UX/UI Redesign', color: 'neon-blue', image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800' },
-  { id: 2, title: 'Cyber Security Dashboard', category: 'Backend Security', color: 'neon-pink', image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800' },
-  { id: 3, title: 'AI Portfolio Assistant', category: 'AI Tools', color: 'neon-yellow', image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800' },
-  { id: 4, title: 'Fintech Mobile App', category: 'Mobile App', color: 'neon-purple', image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=800' },
-  { id: 5, title: 'Supply Chain Tracker', category: 'Blockchain', color: 'neon-green', image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=800' },
-  { id: 6, title: 'Creative Studio Platform', category: 'Design SaaS', color: 'neon-blue', image: 'https://images.unsplash.com/photo-1542744094-24638eff58bb?auto=format&fit=crop&q=80&w=800' },
-]
+import { projects } from '../data/projects'
 
 const AllProjects = () => {
   return (
